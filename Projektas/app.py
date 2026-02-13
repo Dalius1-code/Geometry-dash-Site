@@ -45,6 +45,7 @@ def swi():
 @app.route("/Apocalyptic Trilogy")
 def apocalyptic_trilogy():
     return render_template("apocalyptic_trilogy.html", active="Apocalyptic Trilogy")
+
 @app.route("/Kyouki")
 def kyouki():
     return render_template("kyouki.html", active="Kyouki")

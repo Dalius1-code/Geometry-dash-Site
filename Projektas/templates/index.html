@@ -3,6 +3,54 @@
 {% block content %}
 
 <h1>Home Page</h1>
-<p>This is the main page<p>
+<p>On this site you will understand what is geometry dash. Know the best gd players and the best device for gd. You will know a history. And mybe find some easter eggs</p>
+<div class="flex-buttons">
+  <div class="player-buttons">
+    <button class="img-btn" type="button" data-player="Trick">
+        <img src="/static/images/New_Trick.webp" alt="Trick">
+    </button>
 
+    <button class="img-btn" type="button" data-player="Zoink">
+        <img src="/static/images/Zoink.webp" alt="Zoink">
+    </button>
+
+    <button class="img-btn" type="button" data-player="Cursed">
+        <img src="/static/images/New_Cursed.webp" alt="Cursed">
+    </button>
+
+    <button class="img-btn" type="button" data-player="Denni">
+        <img src="/static/images/Denni.webp" alt="Denni">
+    </button>
+
+    <button class="img-btn" type="button" data-player="Gdog">
+        <img src="/static/images/Gdog.webp" alt="Gdog">
+    </button>
+  
+  </div>
+</div>
+<br>
+<img src="/static/images/GD.jpg" class="img">
+<h1>Kocmoc Unleashed</h1>
+<p>This was build in geometry dash</p>
+<iframe class="video" width="800" height="500" 
+    src="https://www.youtube.com/embed/mL0y4HWpPlU"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+</iframe>
+
+
+
+<div id="player-modal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2 id="modal-title">Trick Name</h2>
+        <p id="modal-info">Player information here</p>
+        <p id="modal-rage-title">Funny rage(RAGE)</p>
+        <div id="modal-video"></div>
+    </div>
+</div>
+
+
+<script src="/static/scripts.js"></script>
 {% endblock %}
